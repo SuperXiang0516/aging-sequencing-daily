@@ -333,6 +333,15 @@
       "source": "EasyScholar",
       "status": "matched"
     },
+    "issn:11786973": {
+      "cas": "医学3区",
+      "if": "3.2",
+      "jcr": "Q2",
+      "query_name": "Infection and drug resistance",
+      "retrieved_at": "2026-11-30T08:36:27Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
     "issn:13419145": {
       "cas": "医学4区",
       "if": "2.8",
@@ -735,6 +744,15 @@
       "jcr": "Q1",
       "query_name": "Stem cell research & therapy",
       "retrieved_at": "2026-10-07T06:07:28Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "issn:17582229": {
+      "cas": "生物学3区",
+      "if": "3.1",
+      "jcr": "Q3",
+      "query_name": "Environmental microbiology reports",
+      "retrieved_at": "2026-11-30T08:36:25Z",
       "source": "EasyScholar",
       "status": "matched"
     },
@@ -1512,6 +1530,15 @@
       "source": "EasyScholar",
       "status": "matched"
     },
+    "name:environmental microbiology reports": {
+      "cas": "生物学3区",
+      "if": "3.1",
+      "jcr": "Q3",
+      "query_name": "Environmental microbiology reports",
+      "retrieved_at": "2026-11-30T08:36:25Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
     "name:environmental research": {
       "cas": "环境科学与生态学2区",
       "if": "8.2",
@@ -1671,6 +1698,15 @@
       "jcr": "Q1",
       "query_name": "Human reproduction (Oxford, England)",
       "retrieved_at": "2026-10-12T06:07:05Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "name:infection and drug resistance": {
+      "cas": "医学3区",
+      "if": "3.2",
+      "jcr": "Q2",
+      "query_name": "Infection and drug resistance",
+      "retrieved_at": "2026-11-30T08:36:27Z",
       "source": "EasyScholar",
       "status": "matched"
     },
