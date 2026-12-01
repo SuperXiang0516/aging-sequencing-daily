@@ -486,6 +486,15 @@
       "source": "EasyScholar",
       "status": "matched"
     },
+    "issn:14712334": {
+      "cas": "医学3区",
+      "if": "3.2",
+      "jcr": "Q2",
+      "query_name": "BMC infectious diseases",
+      "retrieved_at": "2026-12-01T16:13:33Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
     "issn:14712377": {
       "cas": "医学3区",
       "if": "2.6",
@@ -1358,6 +1367,15 @@
       "retrieved_at": "2026-09-20T03:52:00Z",
       "source": "preprint",
       "status": "not_applicable"
+    },
+    "name:bmc infectious diseases": {
+      "cas": "医学3区",
+      "if": "3.2",
+      "jcr": "Q2",
+      "query_name": "BMC infectious diseases",
+      "retrieved_at": "2026-12-01T16:13:33Z",
+      "source": "EasyScholar",
+      "status": "matched"
     },
     "name:bmc neurology": {
       "cas": "医学3区",
