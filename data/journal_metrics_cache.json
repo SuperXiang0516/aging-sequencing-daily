@@ -747,6 +747,33 @@
       "source": "EasyScholar",
       "status": "matched"
     },
+    "issn:17551471": {
+      "cas": "医学3区",
+      "if": "3.5",
+      "jcr": "Q1",
+      "query_name": "Pigment cell & melanoma research",
+      "retrieved_at": "2026-12-02T21:41:44Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "issn:1755148X": {
+      "cas": "医学3区",
+      "if": "3.5",
+      "jcr": "Q1",
+      "query_name": "Pigment cell & melanoma research",
+      "retrieved_at": "2026-12-02T21:41:44Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "issn:17558794": {
+      "cas": "医学4区",
+      "if": "2.6",
+      "jcr": "Q2",
+      "query_name": "BMC medical genomics",
+      "retrieved_at": "2026-12-02T21:41:57Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
     "issn:17576512": {
       "cas": "医学2区",
       "if": "7.8",
@@ -1116,6 +1143,15 @@
       "source": "EasyScholar",
       "status": "matched"
     },
+    "issn:23968923": {
+      "cas": "生物学4区",
+      "if": "2.4",
+      "jcr": "",
+      "query_name": "Biology methods & protocols",
+      "retrieved_at": "2026-12-02T21:41:52Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
     "issn:23993529": {
       "cas": "医学2区",
       "if": "8.6",
@@ -1359,6 +1395,15 @@
       "source": "EasyScholar",
       "status": "matched"
     },
+    "name:biology methods & protocols": {
+      "cas": "生物学4区",
+      "if": "2.4",
+      "jcr": "",
+      "query_name": "Biology methods & protocols",
+      "retrieved_at": "2026-12-02T21:41:52Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
     "name:biorxiv the preprint server for biology": {
       "cas": "",
       "if": "",
@@ -1374,6 +1419,15 @@
       "jcr": "Q2",
       "query_name": "BMC infectious diseases",
       "retrieved_at": "2026-12-01T16:13:33Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "name:bmc medical genomics": {
+      "cas": "医学4区",
+      "if": "2.6",
+      "jcr": "Q2",
+      "query_name": "BMC medical genomics",
+      "retrieved_at": "2026-12-02T21:41:57Z",
       "source": "EasyScholar",
       "status": "matched"
     },
@@ -1977,6 +2031,15 @@
       "jcr": "Q1",
       "query_name": "Physiologia plantarum",
       "retrieved_at": "2026-10-16T04:39:43Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "name:pigment cell & melanoma research": {
+      "cas": "医学3区",
+      "if": "3.5",
+      "jcr": "Q1",
+      "query_name": "Pigment cell & melanoma research",
+      "retrieved_at": "2026-12-02T21:41:44Z",
       "source": "EasyScholar",
       "status": "matched"
     },
