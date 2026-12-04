@@ -1,34 +1,34 @@
 {
   "schema_version": 3,
   "tracking_domain": "aging-sequencing-v1",
-  "total": 545,
+  "total": 554,
   "by_generation": {
-    "平台未报告": 518,
+    "平台未报告": 527,
     "三代/长读长": 21,
     "二代/短读长": 5,
     "二代+三代": 1
   },
   "by_assay": {
-    "RNA测序": 333,
-    "单细胞RNA测序": 127,
-    "未标注": 99,
-    "空间转录组": 82,
+    "RNA测序": 339,
+    "单细胞RNA测序": 129,
+    "未标注": 100,
+    "空间转录组": 83,
     "单核RNA测序": 48,
-    "全基因组测序": 29,
+    "全基因组测序": 31,
     "ATAC-seq": 10,
-    "全外显子组测序": 9,
+    "全外显子组测序": 10,
     "ChIP-seq": 6,
     "DNA甲基化测序": 6,
     "宏基因组测序": 5,
     "直接RNA测序": 2
   },
   "by_aging_topic": {
-    "生理性衰老": 330,
-    "细胞衰老": 154,
-    "衰老研究": 88,
-    "年龄相关疾病": 73,
+    "生理性衰老": 335,
+    "细胞衰老": 157,
+    "衰老研究": 90,
+    "年龄相关疾病": 74,
     "长寿与寿命": 64,
-    "衰老干预与年轻化": 35,
+    "衰老干预与年轻化": 36,
     "免疫衰老与炎性衰老": 20,
     "虚弱与肌少症": 19,
     "生物年龄与衰老时钟": 15,
@@ -74,6 +74,7 @@
     "年龄加速": 1,
     "年龄相关B细胞": 1,
     "年龄相关产蛋性能下降": 1,
+    "年龄相关免疫衰退": 1,
     "年龄相关听力损失": 1,
     "年龄相关哮喘加重": 1,
     "年龄相关器官受累": 1,
@@ -85,6 +86,7 @@
     "年龄相关眼病": 1,
     "年龄相关神经衰退对骨骼的影响": 1,
     "年龄相关突变机制": 1,
+    "年龄相关色素减退": 1,
     "年龄相关视网膜变性": 1,
     "年龄触发衰老": 1,
     "应激诱导早衰": 1,
@@ -131,6 +133,7 @@
     "绝经后骨质疏松": 1,
     "肌少性肥胖": 1,
     "肌少症": 1,
+    "脱发": 1,
     "致癌基因诱导的衰老": 1,
     "芽龄相关表达变化": 1,
     "蛋白稳态": 1,
@@ -172,8 +175,8 @@
     "骨骼肌衰老": 1
   },
   "by_species": {
-    "人": 316,
-    "小鼠": 184,
+    "人": 323,
+    "小鼠": 188,
     "未标注": 68,
     "大鼠": 18,
     "人类": 13,
@@ -228,27 +231,27 @@
     "黍亚科禾草": 1
   },
   "by_ai_status": {
-    "success": 545
+    "success": 554
   },
   "by_journal_metrics_status": {
-    "matched": 434,
+    "matched": 443,
     "not_applicable": 85,
     "error": 24,
     "not_found": 2
   },
   "by_year": {
     "2027": 9,
-    "2026": 530,
+    "2026": 539,
     "2025": 4,
     "2024": 2
   },
   "by_type": {
-    "研究论文": 487,
+    "研究论文": 495,
     "综述": 38,
     "Benchmark": 17,
+    "案例报告": 2,
     "临床试验": 1,
-    "其他": 1,
-    "案例报告": 1
+    "其他": 1
   },
   "top_journals": {
     "bioRxiv : the preprint server for biology": 65,
@@ -264,12 +267,12 @@
     "Biomolecules": 6,
     "Genes": 6,
     "FASEB journal : official publication of the Federation of American Societies for Experimental Biology": 5,
+    "Journal of neuroinflammation": 5,
     "Methods in molecular biology (Clifton, N.J.)": 5,
     "iScience": 5,
     "Alzheimer's & dementia : the journal of the Alzheimer's Association": 4,
     "BMC cancer": 4,
     "Biochemical and biophysical research communications": 4,
-    "Biomedicines": 4,
-    "Genome biology": 4
+    "Biomedicines": 4
   }
 }

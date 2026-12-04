@@ -1296,6 +1296,24 @@
       "source": "EasyScholar",
       "status": "matched"
     },
+    "issn:28310896": {
+      "cas": "医学4区",
+      "if": "2.8",
+      "jcr": "Q3",
+      "query_name": "Biomolecules & biomedicine",
+      "retrieved_at": "2026-12-04T01:10:03Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "issn:2831090X": {
+      "cas": "医学4区",
+      "if": "2.8",
+      "jcr": "Q3",
+      "query_name": "Biomolecules & biomedicine",
+      "retrieved_at": "2026-12-04T01:10:03Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
     "issn:29499283": {
       "cas": "",
       "if": "",
@@ -1401,6 +1419,15 @@
       "jcr": "",
       "query_name": "Biology methods & protocols",
       "retrieved_at": "2026-12-02T21:41:52Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "name:biomolecules & biomedicine": {
+      "cas": "医学4区",
+      "if": "2.8",
+      "jcr": "Q3",
+      "query_name": "Biomolecules & biomedicine",
+      "retrieved_at": "2026-12-04T01:10:03Z",
       "source": "EasyScholar",
       "status": "matched"
     },
