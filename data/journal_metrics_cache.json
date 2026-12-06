@@ -108,6 +108,15 @@
       "source": "EasyScholar",
       "status": "matched"
     },
+    "issn:01884409": {
+      "cas": "医学4区",
+      "if": "3.6",
+      "jcr": "Q2",
+      "query_name": "Archives of medical research",
+      "retrieved_at": "2026-12-06T07:43:36Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
     "issn:02636484": {
       "cas": "生物学4区",
       "if": "3.5",
@@ -810,6 +819,15 @@
       "source": "EasyScholar",
       "status": "matched"
     },
+    "issn:18735487": {
+      "cas": "医学4区",
+      "if": "3.6",
+      "jcr": "Q2",
+      "query_name": "Archives of medical research",
+      "retrieved_at": "2026-12-06T07:43:36Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
     "issn:18736815": {
       "cas": "医学3区",
       "if": "5.1",
@@ -1374,6 +1392,15 @@
       "jcr": "Q2",
       "query_name": "Archives of gerontology and geriatrics",
       "retrieved_at": "2026-09-20T13:42:02Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "name:archives of medical research": {
+      "cas": "医学4区",
+      "if": "3.6",
+      "jcr": "Q2",
+      "query_name": "Archives of medical research",
+      "retrieved_at": "2026-12-06T07:43:36Z",
       "source": "EasyScholar",
       "status": "matched"
     },
