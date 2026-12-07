@@ -1,9 +1,9 @@
 {
   "schema_version": 3,
   "tracking_domain": "aging-sequencing-v1",
-  "total": 621,
+  "total": 623,
   "by_generation": {
-    "平台未报告": 588,
+    "平台未报告": 590,
     "三代/长读长": 23,
     "二代/短读长": 9,
     "二代+三代": 1
@@ -11,7 +11,7 @@
   "by_assay": {
     "RNA测序": 374,
     "单细胞RNA测序": 140,
-    "未标注": 112,
+    "未标注": 114,
     "空间转录组": 91,
     "单核RNA测序": 61,
     "全基因组测序": 41,
@@ -23,16 +23,16 @@
     "直接RNA测序": 2
   },
   "by_aging_topic": {
-    "生理性衰老": 386,
+    "生理性衰老": 388,
     "细胞衰老": 165,
     "年龄相关疾病": 125,
     "衰老研究": 94,
     "长寿与寿命": 74,
     "衰老干预与年轻化": 38,
     "免疫衰老与炎性衰老": 20,
-    "虚弱与肌少症": 19,
+    "虚弱与肌少症": 20,
     "生物年龄与衰老时钟": 15,
-    "衰老相关分泌表型": 12,
+    "衰老相关分泌表型": 13,
     "衰老": 10,
     "免疫衰老": 9,
     "生殖衰老": 7,
@@ -148,6 +148,7 @@
     "表观遗传衰老时钟": 1,
     "表观遗传调控": 1,
     "衰弱": 1,
+    "衰老与肿瘤免疫微环境": 1,
     "衰老与肿瘤微环境": 1,
     "衰老时钟": 1,
     "衰老样标志": 1,
@@ -186,8 +187,8 @@
     "骨骼肌衰老": 1
   },
   "by_species": {
-    "人": 369,
-    "小鼠": 208,
+    "人": 371,
+    "小鼠": 209,
     "未标注": 76,
     "人类": 19,
     "大鼠": 18,
@@ -243,22 +244,22 @@
     "黍亚科禾草": 1
   },
   "by_ai_status": {
-    "success": 621
+    "success": 623
   },
   "by_journal_metrics_status": {
-    "matched": 505,
+    "matched": 506,
     "not_applicable": 90,
-    "error": 24,
+    "error": 25,
     "not_found": 2
   },
   "by_year": {
     "2027": 9,
-    "2026": 606,
+    "2026": 608,
     "2025": 4,
     "2024": 2
   },
   "by_type": {
-    "研究论文": 560,
+    "研究论文": 562,
     "综述": 40,
     "Benchmark": 17,
     "案例报告": 2,
@@ -271,8 +272,8 @@
     "Aging cell": 20,
     "International journal of molecular sciences": 19,
     "Frontiers in immunology": 12,
+    "Advanced science (Weinheim, Baden-Wurttemberg, Germany)": 10,
     "Nature communications": 10,
-    "Advanced science (Weinheim, Baden-Wurttemberg, Germany)": 9,
     "Research square": 9,
     "medRxiv : the preprint server for health sciences": 9,
     "GeroScience": 8,
