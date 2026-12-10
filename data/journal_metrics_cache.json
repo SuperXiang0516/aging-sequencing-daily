@@ -243,6 +243,15 @@
       "source": "EasyScholar",
       "status": "matched"
     },
+    "issn:09373462": {
+      "cas": "医学3区",
+      "if": "2.0",
+      "jcr": "Q3",
+      "query_name": "International urogynecology journal",
+      "retrieved_at": "2026-12-10T14:33:41Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
     "issn:09394451": {
       "cas": "生物学3区",
       "if": "3.2",
@@ -312,6 +321,15 @@
       "jcr": "Q4",
       "query_name": "Inhalation toxicology",
       "retrieved_at": "2026-10-04T06:00:26Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "issn:10948341": {
+      "cas": "生物学4区",
+      "if": "2.5",
+      "jcr": "Q3",
+      "query_name": "Physiological genomics",
+      "retrieved_at": "2026-12-10T14:33:40Z",
       "source": "EasyScholar",
       "status": "matched"
     },
@@ -438,6 +456,15 @@
       "jcr": "Q2",
       "query_name": "Naunyn-Schmiedeberg's archives of pharmacology",
       "retrieved_at": "2026-11-29T07:37:47Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "issn:14333023": {
+      "cas": "医学3区",
+      "if": "2.0",
+      "jcr": "Q3",
+      "query_name": "International urogynecology journal",
+      "retrieved_at": "2026-12-10T14:33:41Z",
       "source": "EasyScholar",
       "status": "matched"
     },
@@ -573,6 +600,15 @@
       "jcr": "Q1",
       "query_name": "Poultry science",
       "retrieved_at": "2026-09-23T04:51:08Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "issn:15312267": {
+      "cas": "生物学4区",
+      "if": "2.5",
+      "jcr": "Q3",
+      "query_name": "Physiological genomics",
+      "retrieved_at": "2026-12-10T14:33:40Z",
       "source": "EasyScholar",
       "status": "matched"
     },
@@ -1323,6 +1359,15 @@
       "source": "EasyScholar",
       "status": "matched"
     },
+    "issn:27679764": {
+      "cas": "医学4区",
+      "if": "4.0",
+      "jcr": "",
+      "query_name": "Cancer research communications",
+      "retrieved_at": "2026-12-10T14:33:42Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
     "issn:27725723": {
       "cas": "",
       "if": "3.3",
@@ -1545,6 +1590,15 @@
       "jcr": "",
       "query_name": "Breast cancer : basic and clinical research",
       "retrieved_at": "2026-11-19T07:34:12Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "name:cancer research communications": {
+      "cas": "医学4区",
+      "if": "4.0",
+      "jcr": "",
+      "query_name": "Cancer research communications",
+      "retrieved_at": "2026-12-10T14:33:42Z",
       "source": "EasyScholar",
       "status": "matched"
     },
@@ -1917,6 +1971,15 @@
       "source": "EasyScholar",
       "status": "matched"
     },
+    "name:international urogynecology journal": {
+      "cas": "医学3区",
+      "if": "2.0",
+      "jcr": "Q3",
+      "query_name": "International urogynecology journal",
+      "retrieved_at": "2026-12-10T14:33:41Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
     "name:journal of bone and mineral metabolism": {
       "cas": "医学4区",
       "if": "2.9",
@@ -2130,6 +2193,15 @@
       "jcr": "Q1",
       "query_name": "Physiologia plantarum",
       "retrieved_at": "2026-10-16T04:39:43Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "name:physiological genomics": {
+      "cas": "生物学4区",
+      "if": "2.5",
+      "jcr": "Q3",
+      "query_name": "Physiological genomics",
+      "retrieved_at": "2026-12-10T14:33:40Z",
       "source": "EasyScholar",
       "status": "matched"
     },
