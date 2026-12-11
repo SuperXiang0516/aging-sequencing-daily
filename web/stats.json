@@ -1,19 +1,19 @@
 {
   "schema_version": 3,
   "tracking_domain": "aging-sequencing-v1",
-  "total": 646,
+  "total": 652,
   "by_generation": {
-    "平台未报告": 613,
+    "平台未报告": 619,
     "三代/长读长": 23,
     "二代/短读长": 9,
     "二代+三代": 1
   },
   "by_assay": {
-    "RNA测序": 388,
-    "单细胞RNA测序": 148,
-    "未标注": 117,
+    "RNA测序": 391,
+    "单细胞RNA测序": 150,
+    "未标注": 120,
     "空间转录组": 95,
-    "单核RNA测序": 64,
+    "单核RNA测序": 65,
     "全基因组测序": 42,
     "ATAC-seq": 12,
     "全外显子组测序": 12,
@@ -23,12 +23,12 @@
     "直接RNA测序": 2
   },
   "by_aging_topic": {
-    "生理性衰老": 405,
-    "细胞衰老": 170,
-    "年龄相关疾病": 127,
+    "生理性衰老": 409,
+    "细胞衰老": 173,
+    "年龄相关疾病": 128,
     "衰老研究": 96,
     "长寿与寿命": 79,
-    "衰老干预与年轻化": 38,
+    "衰老干预与年轻化": 39,
     "免疫衰老与炎性衰老": 21,
     "虚弱与肌少症": 21,
     "生物年龄与衰老时钟": 15,
@@ -193,9 +193,9 @@
     "骨骼肌衰老": 1
   },
   "by_species": {
-    "人": 387,
-    "小鼠": 218,
-    "未标注": 77,
+    "人": 391,
+    "小鼠": 219,
+    "未标注": 78,
     "人类": 19,
     "大鼠": 19,
     "线虫": 13,
@@ -235,6 +235,7 @@
     "橡胶树": 1,
     "沙梨": 1,
     "澳洲坚果": 1,
+    "灯塔水母": 1,
     "犏牛": 1,
     "玉米": 1,
     "王企鹅（Aptenodytes patagonicus）": 1,
@@ -252,22 +253,22 @@
     "黍亚科禾草": 1
   },
   "by_ai_status": {
-    "success": 646
+    "success": 652
   },
   "by_journal_metrics_status": {
-    "matched": 526,
+    "matched": 531,
     "not_applicable": 90,
-    "error": 28,
+    "error": 29,
     "not_found": 2
   },
   "by_year": {
     "2027": 9,
-    "2026": 630,
+    "2026": 636,
     "2025": 5,
     "2024": 2
   },
   "by_type": {
-    "研究论文": 581,
+    "研究论文": 587,
     "综述": 42,
     "Benchmark": 18,
     "临床试验": 2,
@@ -279,7 +280,7 @@
     "Alzheimer's & dementia : the journal of the Alzheimer's Association": 56,
     "Aging cell": 21,
     "International journal of molecular sciences": 19,
-    "Frontiers in immunology": 12,
+    "Frontiers in immunology": 13,
     "Advanced science (Weinheim, Baden-Wurttemberg, Germany)": 10,
     "Nature communications": 10,
     "Research square": 9,
