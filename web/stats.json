@@ -1,18 +1,18 @@
 {
   "schema_version": 3,
   "tracking_domain": "aging-sequencing-v1",
-  "total": 652,
+  "total": 660,
   "by_generation": {
-    "平台未报告": 619,
-    "三代/长读长": 23,
+    "平台未报告": 626,
+    "三代/长读长": 24,
     "二代/短读长": 9,
     "二代+三代": 1
   },
   "by_assay": {
-    "RNA测序": 391,
-    "单细胞RNA测序": 150,
-    "未标注": 120,
-    "空间转录组": 95,
+    "RNA测序": 395,
+    "单细胞RNA测序": 153,
+    "未标注": 123,
+    "空间转录组": 96,
     "单核RNA测序": 65,
     "全基因组测序": 42,
     "ATAC-seq": 12,
@@ -23,14 +23,14 @@
     "直接RNA测序": 2
   },
   "by_aging_topic": {
-    "生理性衰老": 409,
-    "细胞衰老": 173,
-    "年龄相关疾病": 128,
-    "衰老研究": 96,
+    "生理性衰老": 414,
+    "细胞衰老": 176,
+    "年龄相关疾病": 129,
+    "衰老研究": 98,
     "长寿与寿命": 79,
     "衰老干预与年轻化": 39,
+    "虚弱与肌少症": 22,
     "免疫衰老与炎性衰老": 21,
-    "虚弱与肌少症": 21,
     "生物年龄与衰老时钟": 15,
     "衰老相关分泌表型": 15,
     "免疫衰老": 12,
@@ -77,6 +77,7 @@
     "叶片衰老": 1,
     "宿主年龄与产q细菌丰度的负相关": 1,
     "小胶质细胞衰老": 1,
+    "巨噬细胞衰老": 1,
     "年龄依赖性开花": 1,
     "年龄修饰作用": 1,
     "年龄加速": 1,
@@ -96,6 +97,7 @@
     "年龄相关神经衰退对骨骼的影响": 1,
     "年龄相关突变机制": 1,
     "年龄相关细菌多样性下降": 1,
+    "年龄相关肺动脉高压": 1,
     "年龄相关色素减退": 1,
     "年龄相关视网膜变性": 1,
     "年龄触发衰老": 1,
@@ -193,10 +195,10 @@
     "骨骼肌衰老": 1
   },
   "by_species": {
-    "人": 391,
-    "小鼠": 219,
-    "未标注": 78,
-    "人类": 19,
+    "人": 395,
+    "小鼠": 221,
+    "未标注": 79,
+    "人类": 20,
     "大鼠": 19,
     "线虫": 13,
     "非人灵长类": 11,
@@ -222,6 +224,7 @@
     "八齿鼠（Octodon degus）": 1,
     "冈比亚按蚊": 1,
     "化脓性链球菌": 1,
+    "啮齿动物": 1,
     "啮齿类": 1,
     "大肠杆菌": 1,
     "大西洋大比目鱼（Hippoglossus hippoglossus）": 1,
@@ -253,24 +256,24 @@
     "黍亚科禾草": 1
   },
   "by_ai_status": {
-    "success": 652
+    "success": 660
   },
   "by_journal_metrics_status": {
-    "matched": 531,
+    "matched": 538,
     "not_applicable": 90,
-    "error": 29,
+    "error": 30,
     "not_found": 2
   },
   "by_year": {
     "2027": 9,
-    "2026": 636,
+    "2026": 644,
     "2025": 5,
     "2024": 2
   },
   "by_type": {
-    "研究论文": 587,
-    "综述": 42,
-    "Benchmark": 18,
+    "研究论文": 593,
+    "综述": 43,
+    "Benchmark": 19,
     "临床试验": 2,
     "案例报告": 2,
     "其他": 1
@@ -279,7 +282,7 @@
     "bioRxiv : the preprint server for biology": 68,
     "Alzheimer's & dementia : the journal of the Alzheimer's Association": 56,
     "Aging cell": 21,
-    "International journal of molecular sciences": 19,
+    "International journal of molecular sciences": 20,
     "Frontiers in immunology": 13,
     "Advanced science (Weinheim, Baden-Wurttemberg, Germany)": 10,
     "Nature communications": 10,
