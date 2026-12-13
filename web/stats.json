@@ -1,33 +1,33 @@
 {
   "schema_version": 3,
   "tracking_domain": "aging-sequencing-v1",
-  "total": 660,
+  "total": 665,
   "by_generation": {
-    "平台未报告": 626,
+    "平台未报告": 631,
     "三代/长读长": 24,
     "二代/短读长": 9,
     "二代+三代": 1
   },
   "by_assay": {
-    "RNA测序": 395,
-    "单细胞RNA测序": 153,
+    "RNA测序": 399,
+    "单细胞RNA测序": 154,
     "未标注": 123,
-    "空间转录组": 96,
+    "空间转录组": 97,
     "单核RNA测序": 65,
     "全基因组测序": 42,
-    "ATAC-seq": 12,
+    "ATAC-seq": 14,
     "全外显子组测序": 12,
+    "ChIP-seq": 7,
     "宏基因组测序": 7,
-    "ChIP-seq": 6,
     "DNA甲基化测序": 6,
     "直接RNA测序": 2
   },
   "by_aging_topic": {
-    "生理性衰老": 414,
-    "细胞衰老": 176,
-    "年龄相关疾病": 129,
-    "衰老研究": 98,
-    "长寿与寿命": 79,
+    "生理性衰老": 417,
+    "细胞衰老": 178,
+    "年龄相关疾病": 130,
+    "衰老研究": 100,
+    "长寿与寿命": 80,
     "衰老干预与年轻化": 39,
     "虚弱与肌少症": 22,
     "免疫衰老与炎性衰老": 21,
@@ -39,10 +39,10 @@
     "生殖衰老": 7,
     "卵巢衰老": 5,
     "氧化应激": 5,
+    "认知衰老": 5,
     "DNA损伤": 4,
     "年龄相关性黄斑变性": 4,
     "表观遗传衰老": 4,
-    "认知衰老": 4,
     "克隆性造血": 3,
     "加速衰老": 3,
     "寿命": 3,
@@ -170,6 +170,7 @@
     "衰老相关细胞因子": 1,
     "衰老相关细胞群体变化": 1,
     "衰老相关血管性痴呆": 1,
+    "衰老相关表型": 1,
     "衰老相关转录特征": 1,
     "衰老相关转录程序": 1,
     "衰老相关转录组": 1,
@@ -195,9 +196,9 @@
     "骨骼肌衰老": 1
   },
   "by_species": {
-    "人": 395,
-    "小鼠": 221,
-    "未标注": 79,
+    "人": 397,
+    "小鼠": 224,
+    "未标注": 80,
     "人类": 20,
     "大鼠": 19,
     "线虫": 13,
@@ -206,10 +207,10 @@
     "鸡": 6,
     "食蟹猴": 5,
     "斑马鱼": 4,
+    "牛": 4,
     "牦牛": 4,
     "猪": 4,
     "恒河猴": 3,
-    "牛": 3,
     "犬": 3,
     "猕猴": 3,
     "短命鱼": 3,
@@ -256,22 +257,22 @@
     "黍亚科禾草": 1
   },
   "by_ai_status": {
-    "success": 660
+    "success": 665
   },
   "by_journal_metrics_status": {
-    "matched": 538,
+    "matched": 543,
     "not_applicable": 90,
     "error": 30,
     "not_found": 2
   },
   "by_year": {
     "2027": 9,
-    "2026": 644,
+    "2026": 649,
     "2025": 5,
     "2024": 2
   },
   "by_type": {
-    "研究论文": 593,
+    "研究论文": 598,
     "综述": 43,
     "Benchmark": 19,
     "临床试验": 2,
@@ -293,11 +294,11 @@
     "Biomolecules": 6,
     "Genes": 6,
     "iScience": 6,
+    "Biochemical and biophysical research communications": 5,
     "FASEB journal : official publication of the Federation of American Societies for Experimental Biology": 5,
     "Journal of neuroinflammation": 5,
     "Methods in molecular biology (Clifton, N.J.)": 5,
     "PloS one": 5,
-    "BMC cancer": 4,
-    "Biochemical and biophysical research communications": 4
+    "BMC cancer": 4
   }
 }

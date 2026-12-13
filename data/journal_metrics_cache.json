@@ -99,6 +99,15 @@
       "source": "EasyScholar",
       "status": "matched"
     },
+    "issn:00476374": {
+      "cas": "医学2区",
+      "if": "6.5",
+      "jcr": "Q1",
+      "query_name": "Mechanisms of ageing and development",
+      "retrieved_at": "2026-12-13T13:33:38Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
     "issn:01476513": {
       "cas": "环境科学与生态学2区",
       "if": "6.6",
@@ -870,6 +879,15 @@
       "jcr": "Q3",
       "query_name": "Environmental microbiology reports",
       "retrieved_at": "2026-11-30T08:36:25Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "issn:18726216": {
+      "cas": "医学2区",
+      "if": "6.5",
+      "jcr": "Q1",
+      "query_name": "Mechanisms of ageing and development",
+      "retrieved_at": "2026-12-13T13:33:38Z",
       "source": "EasyScholar",
       "status": "matched"
     },
@@ -2112,6 +2130,15 @@
       "jcr": "Q1",
       "query_name": "Materials today. Bio",
       "retrieved_at": "2026-10-21T04:57:14Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "name:mechanisms of ageing and development": {
+      "cas": "医学2区",
+      "if": "6.5",
+      "jcr": "Q1",
+      "query_name": "Mechanisms of ageing and development",
+      "retrieved_at": "2026-12-13T13:33:38Z",
       "source": "EasyScholar",
       "status": "matched"
     },
