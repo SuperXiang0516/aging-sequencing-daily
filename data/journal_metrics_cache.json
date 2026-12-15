@@ -54,6 +54,15 @@
       "source": "EasyScholar",
       "status": "matched"
     },
+    "issn:00221317": {
+      "cas": "医学4区",
+      "if": "3.8",
+      "jcr": "Q2",
+      "query_name": "The Journal of general virology",
+      "retrieved_at": "2026-12-15T19:38:21Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
     "issn:00221503": {
       "cas": "生物学2区",
       "if": "2.2",
@@ -510,6 +519,15 @@
       "jcr": "Q1",
       "query_name": "Human reproduction (Oxford, England)",
       "retrieved_at": "2026-10-12T06:07:05Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "issn:14652099": {
+      "cas": "医学4区",
+      "if": "3.8",
+      "jcr": "Q2",
+      "query_name": "The Journal of general virology",
+      "retrieved_at": "2026-12-15T19:38:21Z",
       "source": "EasyScholar",
       "status": "matched"
     },
@@ -2058,6 +2076,15 @@
       "jcr": "Q1",
       "query_name": "Journal of cosmetic dermatology",
       "retrieved_at": "2026-11-19T07:34:24Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "name:journal of general virology": {
+      "cas": "医学4区",
+      "if": "3.8",
+      "jcr": "Q2",
+      "query_name": "The Journal of general virology",
+      "retrieved_at": "2026-12-15T19:38:21Z",
       "source": "EasyScholar",
       "status": "matched"
     },
