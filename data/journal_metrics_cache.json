@@ -396,6 +396,15 @@
       "source": "EasyScholar",
       "status": "matched"
     },
+    "issn:1179142X": {
+      "cas": "医学4区",
+      "if": "0.7",
+      "jcr": "",
+      "query_name": "International medical case reports journal",
+      "retrieved_at": "2026-12-17T06:00:37Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
     "issn:13419145": {
       "cas": "医学4区",
       "if": "2.8",
@@ -816,6 +825,24 @@
       "jcr": "Q2",
       "query_name": "Aging clinical and experimental research",
       "retrieved_at": "2026-12-12T14:53:50Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "issn:17443121": {
+      "cas": "医学4区",
+      "if": "1.3",
+      "jcr": "Q4",
+      "query_name": "International journal of immunogenetics",
+      "retrieved_at": "2026-12-17T06:00:31Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "issn:1744313X": {
+      "cas": "医学4区",
+      "if": "1.3",
+      "jcr": "Q4",
+      "query_name": "International journal of immunogenetics",
+      "retrieved_at": "2026-12-17T06:00:31Z",
       "source": "EasyScholar",
       "status": "matched"
     },
@@ -2025,12 +2052,30 @@
       "source": "EasyScholar",
       "status": "matched"
     },
+    "name:international journal of immunogenetics": {
+      "cas": "医学4区",
+      "if": "1.3",
+      "jcr": "Q4",
+      "query_name": "International journal of immunogenetics",
+      "retrieved_at": "2026-12-17T06:00:31Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
     "name:international journal of neuroscience": {
       "cas": "医学4区",
       "if": "1.7",
       "jcr": "Q4",
       "query_name": "The International journal of neuroscience",
       "retrieved_at": "2026-11-23T07:49:00Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "name:international medical case reports journal": {
+      "cas": "医学4区",
+      "if": "0.7",
+      "jcr": "",
+      "query_name": "International medical case reports journal",
+      "retrieved_at": "2026-12-17T06:00:37Z",
       "source": "EasyScholar",
       "status": "matched"
     },
