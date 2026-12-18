@@ -162,6 +162,15 @@
       "source": "EasyScholar",
       "status": "matched"
     },
+    "issn:02713683": {
+      "cas": "医学4区",
+      "if": "1.7",
+      "jcr": "Q3",
+      "query_name": "Current eye research",
+      "retrieved_at": "2026-12-18T05:32:25Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
     "issn:02724340": {
       "cas": "医学4区",
       "if": "7.4",
@@ -519,6 +528,15 @@
       "jcr": "Q3",
       "query_name": "Amino acids",
       "retrieved_at": "2026-09-20T13:42:06Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "issn:14602202": {
+      "cas": "医学4区",
+      "if": "1.7",
+      "jcr": "Q3",
+      "query_name": "Current eye research",
+      "retrieved_at": "2026-12-18T05:32:25Z",
       "source": "EasyScholar",
       "status": "matched"
     },
@@ -1788,6 +1806,15 @@
       "jcr": "",
       "query_name": "Cureus",
       "retrieved_at": "2026-11-02T06:18:18Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "name:current eye research": {
+      "cas": "医学4区",
+      "if": "1.7",
+      "jcr": "Q3",
+      "query_name": "Current eye research",
+      "retrieved_at": "2026-12-18T05:32:25Z",
       "source": "EasyScholar",
       "status": "matched"
     },
