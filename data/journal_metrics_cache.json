@@ -315,6 +315,15 @@
       "source": "EasyScholar",
       "status": "matched"
     },
+    "issn:10634584": {
+      "cas": "医学1区",
+      "if": "9.2",
+      "jcr": "Q1",
+      "query_name": "Osteoarthritis and cartilage",
+      "retrieved_at": "2026-12-19T05:23:34Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
     "issn:10859195": {
       "cas": "生物学4区",
       "if": "3.0",
@@ -645,6 +654,15 @@
       "jcr": "Q1",
       "query_name": "Environmental science & technology",
       "retrieved_at": "2026-12-09T11:36:40Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "issn:15229653": {
+      "cas": "医学1区",
+      "if": "9.2",
+      "jcr": "Q1",
+      "query_name": "Osteoarthritis and cartilage",
+      "retrieved_at": "2026-12-19T05:23:34Z",
       "source": "EasyScholar",
       "status": "matched"
     },
@@ -1257,6 +1275,15 @@
       "jcr": "Q2",
       "query_name": "Frontiers in pediatrics",
       "retrieved_at": "2026-10-02T05:48:48Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "issn:22964185": {
+      "cas": "生物学3区",
+      "if": "5.8",
+      "jcr": "Q1",
+      "query_name": "Frontiers in bioengineering and biotechnology",
+      "retrieved_at": "2026-12-19T05:23:41Z",
       "source": "EasyScholar",
       "status": "matched"
     },
@@ -1935,6 +1962,15 @@
       "source": "EasyScholar",
       "status": "matched"
     },
+    "name:frontiers in bioengineering and biotechnology": {
+      "cas": "生物学3区",
+      "if": "5.8",
+      "jcr": "Q1",
+      "query_name": "Frontiers in bioengineering and biotechnology",
+      "retrieved_at": "2026-12-19T05:23:41Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
     "name:frontiers in digital health": {
       "cas": "医学3区",
       "if": "5.2",
@@ -2337,6 +2373,15 @@
       "jcr": "Q2",
       "query_name": "Open forum infectious diseases",
       "retrieved_at": "2026-10-01T06:04:15Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "name:osteoarthritis and cartilage": {
+      "cas": "医学1区",
+      "if": "9.2",
+      "jcr": "Q1",
+      "query_name": "Osteoarthritis and cartilage",
+      "retrieved_at": "2026-12-19T05:23:34Z",
       "source": "EasyScholar",
       "status": "matched"
     },
