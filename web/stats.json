@@ -1,18 +1,18 @@
 {
   "schema_version": 3,
   "tracking_domain": "aging-sequencing-v1",
-  "total": 718,
+  "total": 723,
   "by_generation": {
-    "平台未报告": 683,
-    "三代/长读长": 25,
+    "平台未报告": 687,
+    "三代/长读长": 26,
     "二代/短读长": 9,
     "二代+三代": 1
   },
   "by_assay": {
-    "RNA测序": 432,
-    "单细胞RNA测序": 165,
-    "未标注": 132,
-    "空间转录组": 100,
+    "RNA测序": 434,
+    "单细胞RNA测序": 166,
+    "未标注": 135,
+    "空间转录组": 101,
     "单核RNA测序": 72,
     "全基因组测序": 47,
     "ATAC-seq": 15,
@@ -23,9 +23,9 @@
     "直接RNA测序": 2
   },
   "by_aging_topic": {
-    "生理性衰老": 453,
-    "细胞衰老": 189,
-    "年龄相关疾病": 149,
+    "生理性衰老": 457,
+    "细胞衰老": 192,
+    "年龄相关疾病": 152,
     "衰老研究": 111,
     "长寿与寿命": 88,
     "衰老干预与年轻化": 42,
@@ -209,11 +209,11 @@
     "骨骼肌衰老": 1
   },
   "by_species": {
-    "人": 435,
-    "小鼠": 247,
-    "未标注": 85,
+    "人": 436,
+    "小鼠": 248,
+    "未标注": 87,
     "人类": 21,
-    "大鼠": 20,
+    "大鼠": 21,
     "线虫": 15,
     "非人灵长类": 11,
     "果蝇": 9,
@@ -271,23 +271,23 @@
     "黍亚科禾草": 1
   },
   "by_ai_status": {
-    "success": 718
+    "success": 723
   },
   "by_journal_metrics_status": {
-    "matched": 594,
+    "matched": 599,
     "not_applicable": 91,
     "error": 31,
     "not_found": 2
   },
   "by_year": {
-    "2027": 9,
-    "2026": 702,
+    "2027": 10,
+    "2026": 706,
     "2025": 5,
     "2024": 2
   },
   "by_type": {
-    "研究论文": 647,
-    "综述": 44,
+    "研究论文": 651,
+    "综述": 45,
     "Benchmark": 20,
     "案例报告": 3,
     "临床试验": 2,
@@ -299,7 +299,7 @@
     "Aging cell": 24,
     "International journal of molecular sciences": 20,
     "Frontiers in immunology": 14,
-    "Nature communications": 12,
+    "Nature communications": 13,
     "Advanced science (Weinheim, Baden-Wurttemberg, Germany)": 11,
     "Research square": 10,
     "Frontiers in cell and developmental biology": 9,
@@ -313,6 +313,6 @@
     "Investigative ophthalmology & visual science": 5,
     "Journal of advanced research": 5,
     "Journal of neuroinflammation": 5,
-    "Methods in molecular biology (Clifton, N.J.)": 5
+    "Journal of translational medicine": 5
   }
 }
