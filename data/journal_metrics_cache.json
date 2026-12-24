@@ -117,6 +117,15 @@
       "source": "EasyScholar",
       "status": "matched"
     },
+    "issn:01429612": {
+      "cas": "医学1区",
+      "if": "13.6",
+      "jcr": "Q1",
+      "query_name": "Biomaterials",
+      "retrieved_at": "2026-12-24T06:18:07Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
     "issn:01476513": {
       "cas": "环境科学与生态学2区",
       "if": "6.6",
@@ -132,6 +141,15 @@
       "jcr": "Q2",
       "query_name": "Archives of gerontology and geriatrics",
       "retrieved_at": "2026-09-20T13:42:02Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "issn:01712985": {
+      "cas": "医学4区",
+      "if": "3.1",
+      "jcr": "Q3",
+      "query_name": "Immunobiology",
+      "retrieved_at": "2026-12-24T06:18:06Z",
       "source": "EasyScholar",
       "status": "matched"
     },
@@ -468,6 +486,15 @@
       "source": "EasyScholar",
       "status": "matched"
     },
+    "issn:13609947": {
+      "cas": "医学3区",
+      "if": "4.2",
+      "jcr": "Q1",
+      "query_name": "Molecular human reproduction",
+      "retrieved_at": "2026-12-24T06:18:05Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
     "issn:13652249": {
       "cas": "医学4区",
       "if": "3.9",
@@ -564,6 +591,15 @@
       "jcr": "Q1",
       "query_name": "Human reproduction (Oxford, England)",
       "retrieved_at": "2026-10-12T06:07:05Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "issn:14602407": {
+      "cas": "医学3区",
+      "if": "4.2",
+      "jcr": "Q1",
+      "query_name": "Molecular human reproduction",
+      "retrieved_at": "2026-12-24T06:18:05Z",
       "source": "EasyScholar",
       "status": "matched"
     },
@@ -1026,12 +1062,30 @@
       "source": "EasyScholar",
       "status": "matched"
     },
+    "issn:18783279": {
+      "cas": "医学4区",
+      "if": "3.1",
+      "jcr": "Q3",
+      "query_name": "Immunobiology",
+      "retrieved_at": "2026-12-24T06:18:06Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
     "issn:18785891": {
       "cas": "医学2区",
       "if": "3.0",
       "jcr": "Q1",
       "query_name": "Hearing research",
       "retrieved_at": "2026-11-06T06:57:23Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "issn:18785905": {
+      "cas": "医学1区",
+      "if": "13.6",
+      "jcr": "Q1",
+      "query_name": "Biomaterials",
+      "retrieved_at": "2026-12-24T06:18:07Z",
       "source": "EasyScholar",
       "status": "matched"
     },
@@ -1674,6 +1728,15 @@
       "source": "EasyScholar",
       "status": "matched"
     },
+    "name:biomaterials": {
+      "cas": "医学1区",
+      "if": "13.6",
+      "jcr": "Q1",
+      "query_name": "Biomaterials",
+      "retrieved_at": "2026-12-24T06:18:07Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
     "name:biomolecules & biomedicine": {
       "cas": "医学4区",
       "if": "2.8",
@@ -2097,6 +2160,15 @@
       "source": "EasyScholar",
       "status": "matched"
     },
+    "name:immunobiology": {
+      "cas": "医学4区",
+      "if": "3.1",
+      "jcr": "Q3",
+      "query_name": "Immunobiology",
+      "retrieved_at": "2026-12-24T06:18:06Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
     "name:infection and drug resistance": {
       "cas": "医学3区",
       "if": "3.2",
@@ -2328,6 +2400,15 @@
       "jcr": "Q1",
       "query_name": "Molecular ecology resources",
       "retrieved_at": "2026-11-12T07:20:41Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "name:molecular human reproduction": {
+      "cas": "医学3区",
+      "if": "4.2",
+      "jcr": "Q1",
+      "query_name": "Molecular human reproduction",
+      "retrieved_at": "2026-12-24T06:18:05Z",
       "source": "EasyScholar",
       "status": "matched"
     },
