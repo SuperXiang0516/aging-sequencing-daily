@@ -234,6 +234,15 @@
       "source": "EasyScholar",
       "status": "matched"
     },
+    "issn:07368046": {
+      "cas": "医学4区",
+      "if": "1.2",
+      "jcr": "Q3",
+      "query_name": "Pediatric dermatology",
+      "retrieved_at": "2026-12-26T06:05:18Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
     "issn:08958378": {
       "cas": "医学4区",
       "if": "2.1",
@@ -708,6 +717,15 @@
       "jcr": "Q1",
       "query_name": "Osteoarthritis and cartilage",
       "retrieved_at": "2026-12-19T05:23:34Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "issn:15251470": {
+      "cas": "医学4区",
+      "if": "1.2",
+      "jcr": "Q3",
+      "query_name": "Pediatric dermatology",
+      "retrieved_at": "2026-12-26T06:05:18Z",
       "source": "EasyScholar",
       "status": "matched"
     },
@@ -2490,6 +2508,15 @@
       "jcr": "Q4",
       "query_name": "Pakistan journal of pharmaceutical sciences",
       "retrieved_at": "2026-12-22T06:48:59Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "name:pediatric dermatology": {
+      "cas": "医学4区",
+      "if": "1.2",
+      "jcr": "Q3",
+      "query_name": "Pediatric dermatology",
+      "retrieved_at": "2026-12-26T06:05:18Z",
       "source": "EasyScholar",
       "status": "matched"
     },
