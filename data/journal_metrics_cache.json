@@ -162,6 +162,15 @@
       "source": "EasyScholar",
       "status": "matched"
     },
+    "issn:0258851X": {
+      "cas": "医学4区",
+      "if": "1.8",
+      "jcr": "Q3",
+      "query_name": "In vivo (Athens, Greece)",
+      "retrieved_at": "2026-12-30T06:42:34Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
     "issn:02636484": {
       "cas": "生物学4区",
       "if": "3.5",
@@ -204,6 +213,15 @@
       "jcr": "Q3",
       "query_name": "The Journal of international medical research",
       "retrieved_at": "2026-11-19T07:34:08Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "issn:0301472X": {
+      "cas": "医学4区",
+      "if": "2.7",
+      "jcr": "Q2",
+      "query_name": "Experimental hematology",
+      "retrieved_at": "2026-12-30T06:42:37Z",
       "source": "EasyScholar",
       "status": "matched"
     },
@@ -1035,6 +1053,15 @@
       "source": "EasyScholar",
       "status": "matched"
     },
+    "issn:17917549": {
+      "cas": "医学4区",
+      "if": "1.8",
+      "jcr": "Q3",
+      "query_name": "In vivo (Athens, Greece)",
+      "retrieved_at": "2026-12-30T06:42:34Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
     "issn:18726216": {
       "cas": "医学2区",
       "if": "6.5",
@@ -1050,6 +1077,15 @@
       "jcr": "Q2",
       "query_name": "Archives of gerontology and geriatrics",
       "retrieved_at": "2026-09-20T13:42:02Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "issn:18732399": {
+      "cas": "医学4区",
+      "if": "2.7",
+      "jcr": "Q2",
+      "query_name": "Experimental hematology",
+      "retrieved_at": "2026-12-30T06:42:37Z",
       "source": "EasyScholar",
       "status": "matched"
     },
@@ -2043,6 +2079,15 @@
       "source": "EasyScholar",
       "status": "matched"
     },
+    "name:experimental hematology": {
+      "cas": "医学4区",
+      "if": "2.7",
+      "jcr": "Q2",
+      "query_name": "Experimental hematology",
+      "retrieved_at": "2026-12-30T06:42:37Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
     "name:exploration beijing china": {
       "cas": "",
       "if": "30.4",
@@ -2202,6 +2247,15 @@
       "jcr": "Q3",
       "query_name": "Immunobiology",
       "retrieved_at": "2026-12-24T06:18:06Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "name:in vivo athens greece": {
+      "cas": "医学4区",
+      "if": "1.8",
+      "jcr": "Q3",
+      "query_name": "In vivo (Athens, Greece)",
+      "retrieved_at": "2026-12-30T06:42:34Z",
       "source": "EasyScholar",
       "status": "matched"
     },
