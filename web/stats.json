@@ -1,17 +1,17 @@
 {
   "schema_version": 3,
   "tracking_domain": "aging-sequencing-v1",
-  "total": 765,
+  "total": 771,
   "by_generation": {
-    "平台未报告": 728,
-    "三代/长读长": 27,
+    "平台未报告": 733,
+    "三代/长读长": 28,
     "二代/短读长": 9,
     "二代+三代": 1
   },
   "by_assay": {
-    "RNA测序": 457,
+    "RNA测序": 459,
     "单细胞RNA测序": 180,
-    "未标注": 142,
+    "未标注": 146,
     "空间转录组": 106,
     "单核RNA测序": 75,
     "全基因组测序": 48,
@@ -23,16 +23,16 @@
     "直接RNA测序": 2
   },
   "by_aging_topic": {
-    "生理性衰老": 482,
-    "细胞衰老": 201,
-    "年龄相关疾病": 159,
+    "生理性衰老": 487,
+    "细胞衰老": 202,
+    "年龄相关疾病": 161,
     "衰老研究": 118,
     "长寿与寿命": 93,
-    "衰老干预与年轻化": 44,
+    "衰老干预与年轻化": 45,
     "虚弱与肌少症": 25,
     "免疫衰老与炎性衰老": 24,
     "生物年龄与衰老时钟": 18,
-    "衰老相关分泌表型": 15,
+    "衰老相关分泌表型": 16,
     "免疫衰老": 13,
     "衰老": 10,
     "复制性衰老": 7,
@@ -76,6 +76,7 @@
     "代际行为缺陷": 1,
     "克隆性造血不确定潜能": 1,
     "出生后发育": 1,
+    "可变剪接": 1,
     "叶片衰老": 1,
     "宿主年龄与产q细菌丰度的负相关": 1,
     "小胶质细胞衰老": 1,
@@ -219,11 +220,11 @@
     "骨骼肌衰老": 1
   },
   "by_species": {
-    "人": 462,
-    "小鼠": 266,
-    "未标注": 91,
+    "人": 466,
+    "小鼠": 268,
+    "未标注": 92,
+    "大鼠": 23,
     "人类": 22,
-    "大鼠": 22,
     "线虫": 16,
     "非人灵长类": 11,
     "果蝇": 9,
@@ -283,32 +284,32 @@
     "黍亚科禾草": 1
   },
   "by_ai_status": {
-    "success": 765
+    "success": 771
   },
   "by_journal_metrics_status": {
-    "matched": 639,
+    "matched": 644,
     "not_applicable": 91,
-    "error": 33,
+    "error": 34,
     "not_found": 2
   },
   "by_year": {
-    "2027": 11,
-    "2026": 747,
+    "2027": 12,
+    "2026": 752,
     "2025": 5,
     "2024": 2
   },
   "by_type": {
-    "研究论文": 683,
-    "综述": 51,
+    "研究论文": 687,
+    "综述": 53,
     "Benchmark": 21,
     "案例报告": 6,
     "临床试验": 2,
     "其他": 2
   },
   "top_journals": {
-    "Alzheimer's & dementia : the journal of the Alzheimer's Association": 69,
+    "Alzheimer's & dementia : the journal of the Alzheimer's Association": 70,
     "bioRxiv : the preprint server for biology": 68,
-    "Aging cell": 24,
+    "Aging cell": 25,
     "International journal of molecular sciences": 20,
     "Frontiers in immunology": 18,
     "Nature communications": 13,
