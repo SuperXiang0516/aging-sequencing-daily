@@ -1,19 +1,19 @@
 {
   "schema_version": 3,
   "tracking_domain": "aging-sequencing-v1",
-  "total": 771,
+  "total": 780,
   "by_generation": {
-    "平台未报告": 733,
+    "平台未报告": 741,
     "三代/长读长": 28,
-    "二代/短读长": 9,
+    "二代/短读长": 10,
     "二代+三代": 1
   },
   "by_assay": {
-    "RNA测序": 459,
-    "单细胞RNA测序": 180,
-    "未标注": 146,
+    "RNA测序": 466,
+    "单细胞RNA测序": 183,
+    "未标注": 148,
     "空间转录组": 106,
-    "单核RNA测序": 75,
+    "单核RNA测序": 76,
     "全基因组测序": 48,
     "全外显子组测序": 16,
     "ATAC-seq": 15,
@@ -23,11 +23,11 @@
     "直接RNA测序": 2
   },
   "by_aging_topic": {
-    "生理性衰老": 487,
-    "细胞衰老": 202,
+    "生理性衰老": 489,
+    "细胞衰老": 207,
     "年龄相关疾病": 161,
-    "衰老研究": 118,
-    "长寿与寿命": 93,
+    "衰老研究": 121,
+    "长寿与寿命": 94,
     "衰老干预与年轻化": 45,
     "虚弱与肌少症": 25,
     "免疫衰老与炎性衰老": 24,
@@ -79,6 +79,7 @@
     "可变剪接": 1,
     "叶片衰老": 1,
     "宿主年龄与产q细菌丰度的负相关": 1,
+    "寿命与存活": 1,
     "小胶质细胞衰老": 1,
     "巨噬细胞衰老": 1,
     "年龄依赖性开花": 1,
@@ -180,6 +181,7 @@
     "衰老时钟": 1,
     "衰老样标志": 1,
     "衰老样表型": 1,
+    "衰老相关促炎分子": 1,
     "衰老相关克隆性造血": 1,
     "衰老相关基因表达": 1,
     "衰老相关巨噬细胞状态": 1,
@@ -220,10 +222,10 @@
     "骨骼肌衰老": 1
   },
   "by_species": {
-    "人": 466,
-    "小鼠": 268,
-    "未标注": 92,
-    "大鼠": 23,
+    "人": 471,
+    "小鼠": 270,
+    "未标注": 93,
+    "大鼠": 25,
     "人类": 22,
     "线虫": 16,
     "非人灵长类": 11,
@@ -275,6 +277,7 @@
     "花生": 1,
     "蒺藜苜蓿": 1,
     "蚜虫": 1,
+    "蜜蜂（Apis mellifera）": 1,
     "蝾螈": 1,
     "豚鼠": 1,
     "贡氏假鳃鳉": 1,
@@ -284,22 +287,23 @@
     "黍亚科禾草": 1
   },
   "by_ai_status": {
-    "success": 771
+    "success": 780
   },
   "by_journal_metrics_status": {
-    "matched": 644,
+    "matched": 652,
     "not_applicable": 91,
-    "error": 34,
+    "error": 35,
     "not_found": 2
   },
   "by_year": {
     "2027": 12,
-    "2026": 752,
+    "2026": 760,
     "2025": 5,
-    "2024": 2
+    "2024": 2,
+    "2022": 1
   },
   "by_type": {
-    "研究论文": 687,
+    "研究论文": 696,
     "综述": 53,
     "Benchmark": 21,
     "案例报告": 6,
@@ -312,19 +316,19 @@
     "Aging cell": 25,
     "International journal of molecular sciences": 20,
     "Frontiers in immunology": 18,
+    "Advanced science (Weinheim, Baden-Wurttemberg, Germany)": 13,
     "Nature communications": 13,
-    "Advanced science (Weinheim, Baden-Wurttemberg, Germany)": 11,
     "Frontiers in cell and developmental biology": 10,
     "Research square": 10,
     "medRxiv : the preprint server for health sciences": 9,
     "GeroScience": 8,
     "Biomolecules": 6,
     "Genes": 6,
+    "Investigative ophthalmology & visual science": 6,
     "iScience": 6,
     "Biochemical and biophysical research communications": 5,
     "FASEB journal : official publication of the Federation of American Societies for Experimental Biology": 5,
     "Genome biology": 5,
-    "Investigative ophthalmology & visual science": 5,
     "Journal of advanced research": 5,
     "Journal of neuroinflammation": 5
   }

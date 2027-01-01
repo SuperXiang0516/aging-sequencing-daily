@@ -315,6 +315,15 @@
       "source": "EasyScholar",
       "status": "matched"
     },
+    "issn:09359648": {
+      "cas": "材料科学1区",
+      "if": "29.1",
+      "jcr": "Q1",
+      "query_name": "Advanced materials (Deerfield Beach, Fla.)",
+      "retrieved_at": "2027-01-01T07:06:52Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
     "issn:09373462": {
       "cas": "医学3区",
       "if": "2.0",
@@ -726,6 +735,15 @@
       "jcr": "Q1",
       "query_name": "Environmental science & technology",
       "retrieved_at": "2026-12-09T11:36:40Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "issn:15214095": {
+      "cas": "材料科学1区",
+      "if": "29.1",
+      "jcr": "Q1",
+      "query_name": "Advanced materials (Deerfield Beach, Fla.)",
+      "retrieved_at": "2027-01-01T07:06:52Z",
       "source": "EasyScholar",
       "status": "matched"
     },
@@ -1485,6 +1503,15 @@
       "source": "EasyScholar",
       "status": "matched"
     },
+    "issn:24507393": {
+      "cas": "农林科学4区",
+      "if": "1.8",
+      "jcr": "Q2",
+      "query_name": "Journal of veterinary research",
+      "retrieved_at": "2027-01-01T07:07:15Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
     "issn:25000462": {
       "cas": "农林科学4区",
       "if": "1.2",
@@ -1671,6 +1698,15 @@
       "jcr": "Q4",
       "query_name": "Pakistan journal of pharmaceutical sciences",
       "retrieved_at": "2026-12-22T06:48:59Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "name:advanced materials deerfield beach fla": {
+      "cas": "材料科学1区",
+      "if": "29.1",
+      "jcr": "Q1",
+      "query_name": "Advanced materials (Deerfield Beach, Fla.)",
+      "retrieved_at": "2027-01-01T07:06:52Z",
       "source": "EasyScholar",
       "status": "matched"
     },
@@ -2436,6 +2472,15 @@
       "jcr": "Q4",
       "query_name": "Journal of toxicologic pathology",
       "retrieved_at": "2026-11-06T06:57:42Z",
+      "source": "EasyScholar",
+      "status": "matched"
+    },
+    "name:journal of veterinary research": {
+      "cas": "农林科学4区",
+      "if": "1.8",
+      "jcr": "Q2",
+      "query_name": "Journal of veterinary research",
+      "retrieved_at": "2027-01-01T07:07:15Z",
       "source": "EasyScholar",
       "status": "matched"
     },
